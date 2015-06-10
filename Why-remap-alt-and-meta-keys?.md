@@ -1,0 +1,4 @@
+## Why
+At most of the android devices, they have predefined keyboard shortcuts with BT or USB keyboard connected, like meta/alt + tab => task switcher, meta + c => contact, etc. There is no way to disable those shortcuts unless we build our owned image.
+
+We meet this issue at #[25](https://github.com/john-hu/shun-feng-er/issues/25). The solution we use is to remap the keys to some less using keys. And we remap the keys back at our app [here](https://github.com/john-hu/shun-feng-er/blob/a2baf65e0407f294534560278b72474cb9f9dc13/Mouth/app/src/main/java/com/miidio/audio/client/PCKeyMapper.java#L124).
