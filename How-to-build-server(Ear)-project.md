@@ -20,7 +20,7 @@ Once you installed IntelliJ IDEA and open it first time. you will see this welco
 
 ![IntelliJ IDEA welcome](https://googledrive.com/host/0B8IgglTADG9nTXR3VGg1SEZyWnM)
 
-click "Open Project" and select "Ear" folder which in "Shun-Feng-Er" folder you create before.
+Click "Open Project" and select "Ear" folder which in "Shun-Feng-Er" folder you create before.
 
 ![select Ear project](https://googledrive.com/host/0B8IgglTADG9nbzNIeEVNX0RxTmM)
 
