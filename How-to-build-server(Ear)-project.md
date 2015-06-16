@@ -4,7 +4,7 @@ Shun-Feng-Er is split in two part: server(Ear) and client(Month) module. This do
 
 First, you need download [IntelliJ IDEA](https://www.jetbrains.com/idea/). You can just download the Community Edition for free.
 
-##Clone Shun-Feng_Er project from GitHub
+##Clone Shun-Feng-Er project from GitHub
 
 You can use fellowing commend to clone all Shun-Feng-Er source code(include Ear module) from GitHub.
 
