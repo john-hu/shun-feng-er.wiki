@@ -16,11 +16,11 @@ We use [IntelliJ IDEA](https://www.jetbrains.com/idea/) as our IDE. Once you ins
 
 ![IntelliJ IDEA welcome](https://googledrive.com/host/0B8IgglTADG9nTXR3VGg1SEZyWnM)
 
-Click **Open** and choose *Ear* folder which in project folder you create before.
+Click **Open** and choose *Ear* folder which in project folder you created before.
 
 ![IntelliJ IDEA select Ear project](https://googledrive.com/host/0B8IgglTADG9nejFqRElzOEFRT00)
 
-OK!! Now you are successfully open Ear Project for Shun-Fen-Er
+OK!! Now you successfully open **Ear** Project of Shun-Fen-Er
 
 ![IntelliJ IDEA Ear project](https://googledrive.com/host/0B8IgglTADG9nTHdxTXVycGZDWEE)
 
@@ -47,9 +47,37 @@ When you finished this form. click *ok* to close the window. And you will see th
 
 ![IntelliJ_run_Ear_button](https://googledrive.com/host/0B8IgglTADG9nOVZHTUc3WTRtZEU)
 
-Press the *Run* button to start running service. When you see the information at the bottom of the window just like the following picture. it means the server is now successfully listening to the client. You can press the *stop* button on the left side to stop service anytime.
+Press the *Run* button and it will start running service. When you see the information at the bottom of the window just like the following picture. it means the server is now successfully listening to the client. You can press the *stop* button on the left side to stop service anytime.
 
 ![IntelliJ_Ear_runing](https://googledrive.com/host/0B8IgglTADG9nNDVCS0FzUGx0QW8)
 
-*To Be continue.....*
+##Build Client(Month) Project
+The Client(Month) module is an android project. We use [Android Studio](https://developer.android.com/sdk/index.html) as other IDE. 
 
+Once you have installed Android Studio IDE. You will see the following welcome window:
+
+![Android Studio welcome window](https://googledrive.com/host/0B8IgglTADG9nT2VXOHNVVERGclE)
+
+Press *Open an existing Android Studio project* and choose *Month* folder which in project folder you created before.
+
+![Choose Month folder](https://googledrive.com/host/0B8IgglTADG9ndkFHTTZ5V190Yk0)
+
+Now you successfully open **Month** Project of Shun-Fen-Er.
+
+![Month project in Android Studio](https://googledrive.com/host/0B8IgglTADG9nUkMwUzhqYUQwTnc)
+
+Next step, we are going to run this application. Before we do that. You need to prepare an android phone and plugged in with USB or BT keyboard. Make sure you have already [enable USB debug mode](http://www.kingoapp.com/root-tutorials/how-to-enable-usb-debugging-mode-on-android.htm) and connect it to your computer. 
+
+Press the *Run* button on the top of the window.
+
+![Android Studio run button](https://googledrive.com/host/0B8IgglTADG9ncW9zY3RSaGVGdUU)
+
+Select *Choose a running device* and choose your android device.
+
+![Choose running device](https://googledrive.com/host/0B8IgglTADG9nWF9HTTNYalc2MFk)
+
+Now it starting install shun-feng-er app to your android device. When it finish, you will see the following UI on your phone.
+
+![Shun-Feng-Er app](https://googledrive.com/host/0B8IgglTADG9nSTk1aHdxeklITDA)
+
+*To Be continue.....*
