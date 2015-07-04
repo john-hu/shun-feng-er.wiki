@@ -5,12 +5,12 @@ First, get [shun-feng-er](https://github.com/john-hu/shun-feng-er) source code f
 
     git clone https://github.com/john-hu/shun-feng-er.git target_dir
 
-Note that the `target_dir` is the directory you want to place shun-feng-er's source code. And although we clone the source code from shun-feng-er's origin repository now. One you want to start contribute your code, we're highly recommend you fork this project to your own account. For more detail to how to contribute, we will post another article to intro that soon.
+Note that the `target_dir` is the directory you want to place shun-feng-er's source code. Although we clone the source code from shun-feng-er's origin repository now, One you want to start contribute your code, we're highly recommend you fork this project to your own account. For more detail to how to contribute, we will post another article to intro that soon.
 
 When you finished download(clone) the project to your local site. You will see their are three folder in the project folder(default folder name is shun-feng-er): Ear, Month and sample-keys.
 
 ##Build Server(Ear) project
-As we [mentioned](https://github.com/john-hu/shun-feng-er), Shun-Feng-Er is split in to module: Server(Ear) and Client(Month). The Server module is a Java project, run at server, and listen to the client. it's code are contains in *Ear* folder.
+As we [mentioned](https://github.com/john-hu/shun-feng-er), Shun-Feng-Er is split in to module: Server(Ear) and Client(Month). The Server module is a Java project, run at server, and listen to the client. The code are contained in *Ear* folder.
 
 We use [IntelliJ IDEA](https://www.jetbrains.com/idea/) as our IDE. Once you installed IntelliJ IDEA and open it first time. you will see this welcome window:
 
