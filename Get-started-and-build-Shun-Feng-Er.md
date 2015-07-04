@@ -1,4 +1,4 @@
-This article introduce how to build run entire project of shun-feng-er step by step.
+This article introduce how to build and run entire project of shun-feng-er step by step.
 
 ##Clone project from Github
 To get [shun-feng-er](https://github.com/john-hu/shun-feng-er) source code from GitHub. You can use any method you familiar or just type the following commend on your console.
